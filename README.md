@@ -4,7 +4,7 @@
 
 <h3 align="center">Yes, it's me!</h3>
 <p align="center">
-   Simple OSINT script to find Instagram profiles by name and e-mail/phone 
+   Simple OSINT script to find Instagram profiles by name and e-mail/phone by @rapznewidgafera
 </p>
 
 # 💬 Description

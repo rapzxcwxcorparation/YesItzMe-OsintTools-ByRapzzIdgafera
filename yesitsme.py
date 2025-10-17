@@ -21,7 +21,7 @@ def banner():
     print(" | || / -_|_-< | |  _|/(_-< | '  \/ -_)")
     print("  \_, \___/__/ |_|\__| /__/ |_|_|_\___|")
     print("  |__/                                 ")
-    print("\n\tTwitter: " + Fore.MAGENTA + "@blackeko5")
+    print("\n\tTelegram: " + Fore.MAGENTA + "@rapznewidgafera")
 
 
 def getUserId(username, sessionsId):
